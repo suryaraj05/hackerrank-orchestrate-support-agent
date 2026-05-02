@@ -1,0 +1,3 @@
+issue,subject,company,status,product_area,response,justification,request_type
+I forgot my password,Login Issue,hackerrank,escalated,Account & Billing,I understand you're having trouble logging in because you forgot your password. A specialist will follow up with you soon to help resolve this.,Escalated due to insufficient relevant documentation.,product_issue
+Service is down,Outage,claude,escalated,Usage & Limits,I understand you're experiencing a service outage. A specialist will follow up with you soon to help resolve this.,Escalated due to insufficient relevant documentation.,bug
